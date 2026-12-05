@@ -24,8 +24,8 @@ If you run into problems first check our website for help. You can also find hel
 
 - There is a new settings menu in the EASY PLAY section. Please verify your changes. These do replace the QB/RB/Catch assist options. 
 - When user uses the NO HUDDLE function, you must audible to a new play before snapping otherwise you will down the ball.
-- If you make two long sims in a row during dynasty mode, please exit out of the schedule screen before simming a third consecutive time.
-- Please make a save at the beginning of a new season, exit out. Then reload the save and start again. This avoids crashes later!
+- _Best Practice_: If you make two long sims in a row during dynasty mode, please exit out of the schedule screen before simming a third consecutive time.
+- _Best Practice_: Please make a save at the beginning of a new season, exit out. Then reload the save and start again.
 
 ### Discord
 
